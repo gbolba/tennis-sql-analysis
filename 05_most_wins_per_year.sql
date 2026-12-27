@@ -1,11 +1,4 @@
--- SELECT
---     strftime('%Y', tourney_date) AS year,
---     winner_id,
---     COUNT(*) AS wins
--- FROM matches
--- WHERE tourney_date >= '1968-01-01'
--- GROUP BY year, winner_id
--- ORDER BY year, wins DESC;
+-- Who won the most matches each year? (RANK keeps ties)
 
 WITH yearly_wins AS (
     SELECT
