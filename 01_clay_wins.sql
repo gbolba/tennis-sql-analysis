@@ -1,7 +1,8 @@
+-- Who has the most wins on clay?
 SELECT
     p.first_name,
     p.last_name,
-    count(*) AS clay_wins
+    COUNT(*) AS clay_wins
 FROM matches AS m
 JOIN players AS p
     ON m.winner_id = p.player_id
