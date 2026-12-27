@@ -1,3 +1,5 @@
+-- How often does the better-ranked player win, by surface?
+
 SELECT
     surface,
     COUNT(*) AS matches,
