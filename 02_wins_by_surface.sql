@@ -1,3 +1,5 @@
+-- How do the top 10 winners split by surface?
+
 SELECT
     p.first_name,
     p.last_name,
